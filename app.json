@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "StudyMate",
+    "slug": "studymate",
+    "scheme": "studymate",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-notifications"
+    ]
+  }
+}
