@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.*
+*.log
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+google-services.json
+GoogleService-Info.plist
+.DS_Store
